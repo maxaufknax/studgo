@@ -3,6 +3,15 @@
 **StudGo** bringt dein Stud.IP aufs Telefon:
 Stundenplan, Veranstaltungen, Termine, Postfach, Dateien und Campus.
 
+> [!IMPORTANT]
+> **StudGo wird zum 23. Dezember 2026 eingestellt.** Die Leibniz Universität
+> Hannover hebt zu diesem Tag den Zugang der App zu Stud.IP auf. Danach meldet
+> StudGo dich beim nächsten Start ab und entfernt dabei alle Kontodaten vom
+> Gerät: offline behaltene Dateien, den Kalender „StudGo“, Widgets und
+> Erinnerungen. Deine Inhalte in Stud.IP bleiben unberührt und sind weiter im
+> Browser unter <https://studip.uni-hannover.de> erreichbar.
+> Hintergrund: [studgo.de](https://studgo.de/#aus)
+
 ## Kontakt
 
 Fragen, Fehler, Wünsche - am besten per Mail:
@@ -23,6 +32,10 @@ eine vollständige Fassung der App mit Beispieldaten - ohne Konto, ohne
 Netzverbindung.
 
 ### Die Anmeldung schlägt fehl
+
+Ab dem 23. Dezember 2026 ist eine Anmeldung in StudGo nicht mehr möglich:
+Die Universität hebt zu diesem Tag den Zugang der App zu Stud.IP auf.
+Bis dahin gilt:
 
 Die Anmeldung läuft direkt bei `studip.uni-hannover.de` über die
 Uni-Anmeldung (Shibboleth). Wenn dort etwas klemmt:

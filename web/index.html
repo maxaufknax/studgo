@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>StudGo · dein Stud.IP in der Tasche</title>
-<meta name="description" content="StudGo ist die native iOS-App für dein Stud.IP: Stundenplan, Kurse, Dateien, Mensa, Nachrichten und Widgets für den Sperrbildschirm. Kostenlos, quelloffen, ohne Tracker.">
+<meta name="description" content="StudGo ist die native iOS-App für das Stud.IP der LUH, kostenlos und quelloffen. Zum 23.12.2026 beendet die Universität den Zugang. Was das für dich heißt.">
 <meta property="og:title" content="StudGo · dein Stud.IP in der Tasche">
-<meta property="og:description" content="Stundenplan, Kurse, Mensa, Dateien, Nachrichten und Widgets für den Sperrbildschirm: schnell, privat und kostenlos.">
+<meta property="og:description" content="Zum 23. Dezember 2026 beendet die Leibniz Universität Hannover den Zugang von StudGo zu Stud.IP. Was das für dich heißt.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://studgo.de/">
 <meta property="og:image" content="https://studgo.de/assets/og-image.png">
@@ -17,18 +17,19 @@
 <meta property="og:locale" content="de_DE">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://studgo.de/assets/og-image.png">
-<meta name="apple-itunes-app" content="app-id=6804845342">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"MobileApplication","name":"StudGo",
  "operatingSystem":"iOS 16 oder neuer","applicationCategory":"EducationalApplication",
- "description":"Native iOS-App für Stud.IP: Stundenplan, Kurse, Dateien, Mensa, Nachrichten und Widgets.",
- "url":"https://studgo.de/","downloadUrl":"https://apps.apple.com/de/app/studgo/id6804845342",
+ "description":"Native iOS-App für das Stud.IP der LUH: Stundenplan, Kurse, Dateien, Mensa, Nachrichten und Widgets. Zum 23.12.2026 beendet die Universität den Zugang.",
+ "url":"https://studgo.de/",
  "image":"https://studgo.de/assets/og-image.png","inLanguage":["de","en"],
  "offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"},
  "author":{"@type":"Person","name":"Maximilian Paasch"}}
 </script>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+ {"@type":"Question","name":"Funktioniert StudGo nach dem 23. Dezember 2026 noch?",
+  "acceptedAnswer":{"@type":"Answer","text":"Nein. Die Leibniz Universität Hannover hebt den Zugang von StudGo zu Stud.IP zum 23. Dezember 2026 auf. Danach meldet dich die App beim nächsten Start ab und entfernt aus Datenschutzgründen alle Kontodaten vom Gerät. Deine Inhalte in Stud.IP bleiben unberührt."}},
  {"@type":"Question","name":"Funktionieren die Widgets auch ohne Empfang?",
   "acceptedAnswer":{"@type":"Answer","text":"Ja. Die Widgets fragen nie selbst beim Uni-Server an: Sie zeigen den Stand, den die App beim letzten Öffnen hinterlegt hat. Ohne Internet steht dort der letzte bekannte Termin, nicht eine Fehlermeldung."}},
  {"@type":"Question","name":"Kommt mein Stundenplan in den iPhone-Kalender?",
@@ -36,11 +37,11 @@
  {"@type":"Question","name":"Was kostet StudGo?",
   "acceptedAnswer":{"@type":"Answer","text":"Nichts. Die App ist kostenlos, ohne Werbung und ohne In-App-Käufe. Der Quelltext steht unter MIT-Lizenz offen auf GitHub."}},
  {"@type":"Question","name":"Mit welchem Stud.IP funktioniert StudGo?",
-  "acceptedAnswer":{"@type":"Answer","text":"StudGo ist für die Stud.IP-Installation unter studip.uni-hannover.de gebaut und verbindet sich direkt mit ihr. Die Anmeldung läuft über dein Hochschulkonto."}},
+  "acceptedAnswer":{"@type":"Answer","text":"StudGo ist für die Stud.IP-Installation unter studip.uni-hannover.de gebaut und verbindet sich direkt mit ihr. Zum 23. Dezember 2026 beendet die Universität diesen Zugang."}},
  {"@type":"Question","name":"Was passiert mit meinen Daten?",
   "acceptedAnswer":{"@type":"Answer","text":"Die App hat kein eigenes Backend und spricht verschlüsselt direkt mit dem Stud.IP-Server. Zugangs-Tokens liegen nur im Schlüsselbund deines Geräts."}},
  {"@type":"Question","name":"Gibt es StudGo für Android?",
-  "acceptedAnswer":{"@type":"Answer","text":"Derzeit nur iOS ab iOS 16. Eine Android-Version steht nicht auf der Roadmap."}},
+  "acceptedAnswer":{"@type":"Answer","text":"Nein. StudGo gibt es nur für iOS. Mit dem Ende des Zugangs zum 23. Dezember 2026 wird es auch keine Android-Version mehr geben."}},
  {"@type":"Question","name":"Kann ich StudGo ohne Konto ausprobieren?",
   "acceptedAnswer":{"@type":"Answer","text":"Ja. Der Demo-Modus zeigt die vollständige App mit erfundenen Daten, ohne Anmeldung und ohne Verbindung zu einem Uni-Server."}},
  {"@type":"Question","name":"Kann ich Dateien auch offline lesen?",
@@ -259,6 +260,18 @@ header.menu-open .mobile-panel {
   margin-bottom: 22px;
 }
 .badge .dot { width: 8px; height: 8px; border-radius: 50%; background: var(--grad-c); box-shadow: 0 0 10px var(--grad-c); }
+a.badge { text-decoration: none; }
+a.badge:hover { border-color: #f0883e; color: var(--text); }
+.badge-end .dot { background: #f0883e; box-shadow: 0 0 10px #f0883e; }
+.hero h1 .h1-end { display: block; margin-top: .45em; font-size: max(1.1rem, .4em); font-weight: 700; letter-spacing: -.01em; color: var(--muted); }
+#aus .end-card { max-width: 880px; padding: 28px 32px; border: 1px solid var(--line); border-left: 4px solid #f0883e; border-radius: var(--radius); background: var(--surface); box-shadow: var(--shadow); }
+#aus .end-card p { margin: 0 0 14px; }
+#aus .end-card h3 { margin: 24px 0 10px; font-size: 1.1rem; }
+#aus .end-card ul { margin: 0 0 14px; padding-left: 1.2em; }
+#aus .end-card li { margin: 6px 0; }
+#aus .end-card a { color: var(--accent); }
+#aus .end-card .sign { margin: 20px 0 0; color: var(--muted); }
+@media (max-width: 640px) { #aus .end-card { padding: 22px 20px; } }
 .hero h1 { font-size: clamp(2.4rem, 5.6vw, 3.9rem); font-weight: 850; }
 .hero h1 em {
   font-style: normal;
@@ -849,7 +862,7 @@ footer { border-top: 1px solid var(--line); padding: 42px 0 56px; margin-top: 56
     <button type="button" class="menu-toggle" aria-expanded="false" aria-controls="mpanel" aria-label="Menü öffnen oder schließen">
       <span class="bar"></span><span class="bar"></span><span class="bar"></span>
     </button>
-    <a class="btn btn-primary store-mini" href="https://apps.apple.com/de/app/studgo/id6804845342">Laden</a>
+    <a class="btn btn-primary store-mini" href="#aus">Hinweis</a>
   </div>
   <div class="mobile-panel" id="mpanel">
     <div class="wrap">
@@ -857,8 +870,7 @@ footer { border-top: 1px solid var(--line); padding: 42px 0 56px; margin-top: 56
       <a href="#rundgang">Rundgang</a>
       <a href="#warum">Warum StudGo</a>
       <a href="#faq">Fragen</a>
-      <a href="#roadmap">Roadmap</a>
-      <a class="btn btn-primary" href="https://apps.apple.com/de/app/studgo/id6804845342">Im App Store laden</a>
+      <a class="btn btn-primary" href="#aus">Warum StudGo endet</a>
     </div>
   </div>
 </header>
@@ -867,20 +879,17 @@ footer { border-top: 1px solid var(--line); padding: 42px 0 56px; margin-top: 56
 <div class="hero">
   <div class="wrap">
     <div>
-      <span class="badge"><span class="dot"></span>Neu in 1.9: Kursgruppen, Dateien offline, Mensa-Widget</span>
-      <h1>Dein Stud.IP.<br><em>In deiner Tasche.</em></h1>
-      <p class="sub">Eine Hochschule, ganz: StudGo ist die native iOS-App für genau dein Stud.IP - Stundenplan, Kurse, Dateien, Postfach, Campus und Mensa, dazu Widgets und dein Plan im iOS-Kalender. Schnell, privat und kostenlos.</p>
+      <a class="badge badge-end" href="#aus"><span class="dot"></span>Eingestellt: Die LUH beendet den Zugang zum 23.12.2026</a>
+      <h1>Dein Stud.IP.<br><em>In deiner Tasche.</em><span class="h1-end">Bis zum 23. Dezember 2026.</span></h1>
+      <p class="sub">StudGo ist die native iOS-App für das Stud.IP der LUH: Stundenplan, Kurse, Dateien, Postfach, Campus und Mensa, dazu Widgets und dein Plan im iOS-Kalender. Schnell, privat und kostenlos. Zum 23. Dezember 2026 beendet die Universität den Zugang.</p>
       <div class="cta">
-        <a class="btn btn-primary" href="https://apps.apple.com/de/app/studgo/id6804845342">
-          <svg width="20" height="20" viewBox="0 0 384 512" fill="currentColor" aria-hidden="true"><path d="M318.7 268.7c-.2-36.7 16.4-64.4 50-84.8-18.8-26.9-47.2-41.7-84.7-44.6-35.5-2.8-74.3 20.7-88.5 20.7-15 0-49.4-19.7-76.4-19.7C63.3 141.2 4 184.8 4 273.5q0 39.3 14.4 81.2c12.8 36.7 59 126.7 107.2 125.2 25.2-.6 43-17.9 75.8-17.9 31.8 0 48.3 17.9 76.4 17.9 48.6-.7 90.4-82.5 102.6-119.3-65.2-30.7-61.7-90-61.7-91.9zm-52.7-161.5c24.1-28.7 21.9-54.8 21.2-64.1-21.3 1.2-46 14.6-60 31.2-15.4 17.6-24.4 39.4-22.5 63.7 23 1.8 44-10.3 61.3-30.8z"/></svg>
-          Im App Store laden
-        </a>
+        <a class="btn btn-primary" href="#aus">Warum StudGo endet</a>
         <a class="btn btn-outline" href="https://github.com/maxaufknax/studgo">
           <svg width="20" height="20" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg>
           Quelltext auf GitHub
         </a>
       </div>
-      <p class="fineprint">Kostenlos · Ohne Werbung · iOS ab 16 · Ohne Konto testbar</p>
+      <p class="fineprint">Kostenlos · Ohne Werbung · Quelloffen · Zugang endet am 23.12.2026</p>
       <div class="stats">
         <div class="stat"><b>0</b><span>Tracker, Cookies, Werbung</span></div>
         <div class="stat"><b data-count="100" data-suffix=" %">100 %</b><span>quelloffen unter MIT</span></div>
@@ -910,6 +919,30 @@ footer { border-top: 1px solid var(--line); padding: 42px 0 56px; margin-top: 56
   </div>
   <div class="cue" aria-hidden="true"><a href="#features">Mehr entdecken<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></a></div>
 </div>
+
+<section id="aus">
+  <div class="wrap sec-head">
+    <span class="kicker">Eingestellt</span>
+    <h2>StudGo endet am 23. Dezember 2026</h2>
+    <p class="lede">Nicht, weil die App nicht mehr funktioniert. Sondern weil die Leibniz Universität Hannover ihr den Zugang zu Stud.IP entzieht.</p>
+  </div>
+  <div class="wrap">
+    <div class="end-card">
+      <p>Mitte Dezember hat die LUH neue Regeln für den Zugang von Apps zu Stud.IP aufgestellt. Am 18. Dezember kam die Nachricht, dass der Zugang von StudGo zum 23. Dezember aufgehoben wird. Fünf Tage Vorlauf, mitten im Semester, kurz vor Weihnachten.</p>
+      <p>Die Regeln verlangen unter anderem quelloffenen Code und keinen Geschäftszweck. Beides erfüllt StudGo: kostenlos, ohne Werbung, ohne Tracking, der Quellcode vollständig auf GitHub. Verlangt werden aber auch die aktive Teilnahme an offiziellen Entwickler- und Betreiberkonferenzen und Mechanismen, mit denen die Universität die Nutzung der App steuern und messen kann. Für eine App, die bewusst keinerlei Nutzungsdaten erhebt, ist das eine bemerkenswerte Anforderung. Ein Studierendenprojekt, das in der Freizeit entsteht, kommt da nicht durch. <a href="https://www.zqs.uni-hannover.de/fileadmin/zqs/PDF/E-Learning/Vergaberichtlinie_OAuth-Client-Keys_Stud.IP-LUH.pdf">Die Richtlinie ist öffentlich nachzulesen.</a></p>
+      <h3>Was das für dich heißt</h3>
+      <ul>
+        <li>Bis zum 23. Dezember funktioniert StudGo wie gewohnt.</li>
+        <li>Danach meldet dich die App beim nächsten Start ab. Aus Datenschutzgründen entfernt sie dabei alle Kontodaten vom Gerät: offline behaltene Dateien, den Kalender „StudGo“, Widgets und Erinnerungen.</li>
+        <li>Deine Inhalte in Stud.IP bleiben unberührt. Du erreichst sie weiter im Browser unter <a href="https://studip.uni-hannover.de">studip.uni-hannover.de</a>, auch alle Dateien, die du offline behalten hattest.</li>
+        <li>Eine andere App, die die LUH inzwischen selbst anbindet, findest du in Stud.IP unter Profil → Einstellungen.</li>
+      </ul>
+      <h3>Danke</h3>
+      <p>Ein Dankeschön gab es zum Abschied nicht. Deshalb kommt es von mir: Danke an alle, die StudGo genutzt, bewertet und weiterempfohlen haben. Rund 170 Installationen in gut drei Monaten, durchweg mit fünf Sternen bewertet. Gebaut von einem Studenten, in der Freizeit, in gut zwei Wochen bis in den App Store.</p>
+      <p class="sign">Der Quellcode bleibt unter MIT-Lizenz auf <a href="https://github.com/maxaufknax/studgo">GitHub</a>.<br>Maximilian Paasch</p>
+    </div>
+  </div>
+</section>
 
 <div class="wrap marquee" aria-hidden="true">
   <div class="track" id="chips">
@@ -1105,37 +1138,6 @@ footer { border-top: 1px solid var(--line); padding: 42px 0 56px; margin-top: 56
   </div>
 </section>
 
-<section id="starten">
-  <div class="wrap sec-head reveal">
-    <span class="kicker">Starten</span>
-    <h2>In einer Minute startklar</h2>
-    <p class="lede">Kein Konto nötig, um hinzuschauen: Der Demo-Modus zeigt die ganze App, bevor du dich entscheidest.</p>
-  </div>
-  <div class="wrap steps">
-    <div class="step reveal">
-      <span class="s-num">1</span>
-      <div>
-        <b>App laden</b>
-        <p>Kostenlos aus dem App Store: keine In-App-Käufe, keine Werbung. iOS ab 16.</p>
-      </div>
-    </div>
-    <div class="step reveal" style="--d:.08s">
-      <span class="s-num">2</span>
-      <div>
-        <b>Anmelden</b>
-        <p>Mit dem Hochschulkonto über OAuth: Dein Passwort sieht die App nie. Oder erst im Demo-Modus stöbern, ganz ohne Konto.</p>
-      </div>
-    </div>
-    <div class="step reveal" style="--d:.16s">
-      <span class="s-num">3</span>
-      <div>
-        <b>Einrichten</b>
-        <p>Widgets auf den Sperrbildschirm legen, den Kalender-Abgleich einschalten. Eine kurze Einführung führt durch alles.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
 <section id="warum">
   <div class="wrap sec-head reveal">
     <span class="kicker">Warum StudGo</span>
@@ -1197,8 +1199,12 @@ footer { border-top: 1px solid var(--line); padding: 42px 0 56px; margin-top: 56
     <div class="faq-search">
       <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
       <input id="faq-q" type="search" placeholder="Frage suchen, zum Beispiel: Widgets" aria-label="Fragen durchsuchen" autocomplete="off">
-      <span class="faq-count" id="faq-count">13 Fragen</span>
+      <span class="faq-count" id="faq-count">14 Fragen</span>
     </div>
+    <details class="reveal">
+      <summary>Funktioniert StudGo nach dem 23. Dezember 2026 noch?</summary>
+      <p>Nein. Die Leibniz Universität Hannover hebt den Zugang von StudGo zu Stud.IP zum 23. Dezember 2026 auf. Danach meldet dich die App beim nächsten Start ab und entfernt aus Datenschutzgründen alle Kontodaten vom Gerät. Deine Inhalte in Stud.IP bleiben unberührt. <a href="#aus">Zum Hintergrund</a></p>
+    </details>
     <details class="reveal">
       <summary>Funktionieren die Widgets auch ohne Empfang?</summary>
       <p>Ja. Die Widgets fragen nie selbst beim Uni-Server an: Sie zeigen den Stand, den die App beim letzten Öffnen oder beim Hintergrundlauf hinterlegt hat. Ohne Internet steht dort also der letzte bekannte Termin, nicht eine Fehlermeldung.</p>
@@ -1217,7 +1223,7 @@ footer { border-top: 1px solid var(--line); padding: 42px 0 56px; margin-top: 56
     </details>
     <details class="reveal">
       <summary>Mit welchem Stud.IP funktioniert StudGo?</summary>
-      <p>StudGo ist für die Stud.IP-Installation unter <a href="https://studip.uni-hannover.de">studip.uni-hannover.de</a> gebaut und verbindet sich direkt mit ihr. Die Anmeldung läuft über dein Hochschulkonto.</p>
+      <p>StudGo ist für die Stud.IP-Installation unter <a href="https://studip.uni-hannover.de">studip.uni-hannover.de</a> gebaut und verbindet sich direkt mit ihr. Zum 23. Dezember 2026 beendet die Universität diesen Zugang.</p>
     </details>
     <details class="reveal">
       <summary>Welche iOS-Version brauche ich?</summary>
@@ -1229,7 +1235,7 @@ footer { border-top: 1px solid var(--line); padding: 42px 0 56px; margin-top: 56
     </details>
     <details class="reveal">
       <summary>Gibt es StudGo für Android?</summary>
-      <p>Derzeit nur iOS (ab iOS&nbsp;16). Eine Android-Version steht nicht auf der Roadmap. Die eine Plattform richtig zu machen, reicht für ein Nebenprojekt.</p>
+      <p>Nein. StudGo gibt es nur für iOS (ab iOS&nbsp;16). Mit dem Ende des Zugangs zum 23. Dezember 2026 wird es auch keine Android-Version mehr geben.</p>
     </details>
     <details class="reveal">
       <summary>Was passiert mit meinen Daten?</summary>
@@ -1255,28 +1261,17 @@ footer { border-top: 1px solid var(--line); padding: 42px 0 56px; margin-top: 56
   </div>
 </section>
 
-<section id="roadmap">
-  <div class="wrap sec-head reveal">
-    <span class="kicker">Roadmap</span>
-    <h2>Als Nächstes geplant</h2>
-  </div>
-  <div class="wrap roadmap">
-    <div class="step reveal"><b>Persönliche Dateiablage <span class="tag">Geplant</span></b><span>Deine eigenen Dateien von Stud.IP, sortiert und durchsuchbar.</span></div>
-    <div class="step reveal" style="--d:.08s"><b>Forenthemen eröffnen <span class="tag">Geplant</span></b><span>Neue Themen im Kursforum direkt aus der App starten.</span></div>
-  </div>
-</section>
-
 <section>
   <div class="wrap">
     <div class="final reveal">
       <div class="spin" aria-hidden="true"></div>
       <div class="inner">
         <img class="icon-big" src="assets/icon-512.png" alt="StudGo-Symbol" width="76" height="76">
-        <h2>Bereit für das Semester?</h2>
-        <p class="muted">Kostenlos, ohne Anmeldung testbar und in einer Minute installiert.</p>
+        <h2>Danke, dass du dabei warst.</h2>
+        <p class="muted">Der Quellcode bleibt offen, für das nächste Studierendenprojekt. Falls es eins geben darf.</p>
         <div class="cta">
-          <a class="btn btn-primary" href="https://apps.apple.com/de/app/studgo/id6804845342">Im App Store laden</a>
-          <a class="btn btn-outline" href="https://github.com/maxaufknax/studgo">Quelltext ansehen</a>
+          <a class="btn btn-primary" href="https://github.com/maxaufknax/studgo">Quelltext ansehen</a>
+          <a class="btn btn-outline" href="#aus">Warum StudGo endet</a>
         </div>
       </div>
     </div>
@@ -1288,7 +1283,6 @@ footer { border-top: 1px solid var(--line); padding: 42px 0 56px; margin-top: 56
   <div class="wrap foot">
     <div class="col">
       <span class="head">StudGo</span>
-      <a href="https://apps.apple.com/de/app/studgo/id6804845342">App Store</a>
       <a href="https://github.com/maxaufknax/studgo">GitHub</a>
       <a href="https://github.com/maxaufknax/studgo/blob/main/PRIVACY.md">Datenschutzerklärung der App</a>
     </div>
@@ -1303,7 +1297,7 @@ footer { border-top: 1px solid var(--line); padding: 42px 0 56px; margin-top: 56
       <a class="top" href="#top">Nach oben <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="18 15 12 9 6 15"/></svg></a>
     </div>
     <div class="col">
-      <p class="note">StudGo ist ein privates, nichtkommerzielles, quelloffenes Projekt von Maximilian Paasch. Es ist keine offizielle App deiner Hochschule und keine offizielle App von Stud.IP&nbsp;e.V.</p>
+      <p class="note">StudGo ist ein privates, nichtkommerzielles, quelloffenes Projekt von Maximilian Paasch. Es ist keine offizielle App deiner Hochschule und keine offizielle App von Stud.IP&nbsp;e.V. Den Zugang zum Stud.IP der LUH beendet die Universität zum 23.12.2026.</p>
     </div>
   </div>
 </footer>

@@ -1,5 +1,12 @@
 # Mitarbeiten
 
+> [!NOTE]
+> StudGo wird nicht weiterentwickelt: Die Leibniz Universität Hannover hebt
+> den Zugang der App zu Stud.IP zum 23. Dezember 2026 auf. Pull Requests
+> werden nicht mehr eingespielt. Der Code bleibt unter MIT-Lizenz; Forks für
+> andere Stud.IP-Installationen sind ausdrücklich willkommen. Was unten steht,
+> beschreibt, wie das Projekt bis dahin gearbeitet hat.
+
 Fehlerberichte und Pull Requests sind willkommen. StudGo ist ein kleines
 Projekt mit klaren Meinungen - je kürzer und je näher am Stil der App eine
 Änderung ist, desto schneller landet sie.

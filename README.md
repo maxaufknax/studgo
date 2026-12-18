@@ -1,23 +1,44 @@
 # StudGo
 
 <p align="center">
-  <a href="https://apps.apple.com/de/app/studgo/id6804845342"><img src="https://img.shields.io/badge/App%20Store-1.9-%23000" alt="App Store 1.9" /></a>
+  <a href="https://studgo.de/#aus"><img src="https://img.shields.io/badge/Status-eingestellt%20zum%2023.12.2026-c0392b" alt="Status: eingestellt zum 23.12.2026" /></a>
   <a href="https://github.com/maxaufknax/studgo/releases"><img src="https://img.shields.io/github/v/release/maxaufknax/studgo?label=Release" alt="aktuelles Release" /></a>
   <a href="https://studgo.de"><img src="https://img.shields.io/badge/studgo.de-Website-8a5cf6" alt="studgo.de" /></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/Lizenz-MIT-3da35b" alt="MIT" /></a>
 </p>
+
+> [!IMPORTANT]
+> **StudGo wird eingestellt.** Die Leibniz Universität Hannover hebt den
+> OAuth-Client der App zum **23. Dezember 2026** auf. Grundlage ist ihre
+> [Vergaberichtlinie für OAuth-Client-Keys in Stud.IP](https://www.zqs.uni-hannover.de/fileadmin/zqs/PDF/E-Learning/Vergaberichtlinie_OAuth-Client-Keys_Stud.IP-LUH.pdf)
+> mit Stand vom 15. Dezember 2026. Die Nachricht kam am 18. Dezember:
+> fünf Tage Vorlauf, mitten im Semester, kurz vor Weihnachten.
+>
+> Quelloffen und ohne Geschäftszweck: Diese Bedingungen erfüllt StudGo.
+> Verlangt werden aber auch die aktive Teilnahme an offiziellen Entwickler-
+> und Betreiberkonferenzen und Mechanismen, mit denen die Hochschule die
+> Nutzung der App steuern und messen kann. Für eine App, die bewusst keinerlei
+> Nutzungsdaten erhebt, ist das eine bemerkenswerte Anforderung. Ein
+> Studierendenprojekt aus der Freizeit kommt da nicht durch.
+>
+> Bis zum 23. Dezember funktioniert StudGo wie gewohnt. Danach beendet die
+> App beim nächsten Start die Sitzung und entfernt dabei, wie bei jeder
+> Abmeldung, alle Kontodaten vom Gerät. Die Inhalte in Stud.IP bleiben unberührt.
+>
+> Der Code bleibt hier, unter MIT-Lizenz. Danke an alle, die StudGo genutzt,
+> bewertet und weiterempfohlen haben. Mehr auf [studgo.de](https://studgo.de/#aus).
 
 Native iOS-App für **Stud.IP**, eingerichtet auf die Installation unter
 `studip.uni-hannover.de`. Kein eigenes Backend: Die App spricht direkt mit
 diesem Server, Zugangstoken liegen ausschließlich in der Keychain des Geräts.
 
 Quelloffenes Studierendenprojekt, keine offizielle App der Universität.
-Website: [studgo.de](https://studgo.de) · [App Store](https://apps.apple.com/de/app/studgo/id6804845342)
+Website: [studgo.de](https://studgo.de)
 
 <p align="center">
   <img src="media/Preview.gif" alt="StudGo in Bewegung - 28 Sekunden Vorschau" width="220" />
 </p>
-<p align="center">28 Sekunden Vorschau - die Screenshots im App Store zeigen jedes Bild in voller Größe.</p>
+<p align="center">28 Sekunden Vorschau.</p>
 
 Direkt zu: [Funktionen](#funktionen) · [Demo ohne Konto](#ohne-konto-der-demo-modus) · [Ohne Empfang](#ohne-empfang) · [Aufbau](#aufbau) · [Bauen](#bauen) · [API erkunden](#api-erkunden) · [Lizenz](#lizenz)
 
@@ -134,6 +155,10 @@ am 24. September 2026 eingerichtet): Der Token-Endpunkt verlangt kein
 `client_secret`, PKCE trägt den Anmeldeflow allein (RFC 8252). Der Vorgänger
 Client 15 war *confidential* und ist ausgelaufen - Nutzer mit einer unter
 Client 15 begonnenen Sitzung melden sich einmal neu an.
+
+Client 17 hebt die Universität zum 23. Dezember 2026 auf. Danach weist
+Stud.IP die Anmeldung der App ab, und die App beendet die Sitzung wie bei
+einer Abmeldung.
 
 ## Lizenz
 

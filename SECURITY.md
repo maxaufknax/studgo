@@ -1,5 +1,10 @@
 # Sicherheit
 
+> [!NOTE]
+> StudGo wird zum 23. Dezember 2026 eingestellt. Danach erscheinen keine
+> Updates mehr, auch keine Sicherheitsupdates. Ohne Zugang zu Stud.IP beendet
+> die App die Sitzung und löscht dabei die Zugangstoken aus dem Schlüsselbund.
+
 StudGo hält nichts, was nicht das Gerät gehört: kein eigener Server, keine
 Nutzerkonten unsererseits, kein Analytics. Die App trägt den Zugangstoken eines
 Stud.IP-Kontos - deshalb steht jedes Design-Entscheidung unter der Frage, wie
